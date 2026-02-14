@@ -1,0 +1,99 @@
+/* style.css */
+
+
+@font-face {
+    font-family: 'Lucy Said Ok'; /* name you'll use in CSS */
+    src: url('fonts/LucySaidOk.ttf') format('truetype'); /* path to your TTF file */
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    background-color: #FADADD;
+    overflow-x: hidden; /* prevents horizontal scroll from floating hearts */
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#image-container {
+    position: relative; /* helps layering */
+}
+
+#question {
+    font-family: 'Sacramento', cursive;
+    font-size: 52px;
+}
+
+#options {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    font-size: 26px;
+    font-family: 'Sacramento', cursive;
+    background-color: #FB607F;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #ff4f73;
+    transform: scale(1.1);
+}
+
+/* Yes button pulse animation */
+#yes-button {
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Floating heart animation */
+@keyframes fall {
+    to {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+
+/* 🌸 Soft glowing background animation */
+@keyframes softGlow {
+    0% { background-color: #FADADD; }
+    50% { background-color: #ffd6eb; }
+    100% { background-color: #FADADD; }
+}
+
+.soft-glow {
+    animation: softGlow 3s ease-in-out infinite;
+}
+
+/* 💌 Valentine letter styling */
+.letter-text {
+    font-family: 'Lucy Said Ok', cursive; /* your downloaded font */
+    font-size: 20px;       /* adjust size as needed */
+    line-height: 1.6;      /* spacing between lines */
+    color: #c2185b;        /* optional: Valentine color */
+    white-space: pre-line; /* keeps line breaks from JS text */
+    font-weight: bold;     /* optional bold for emphasis */
+    padding: 0;
+    margin: 0;
+}
